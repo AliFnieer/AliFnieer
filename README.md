@@ -36,6 +36,25 @@
 
 ---
 
+## 📂 Featured Projects
+
+| Project | What it does | Tech |
+|---|---|---|
+| **[Needly Mobile](https://github.com/AliFnieer/needly-mobile)** | A cross-platform app for real-time shared shopping lists and household coordination. | `React Native` `Expo` `TypeScript` |
+| **[Needly Backend](https://github.com/AliFnieer/needly-backend)** | A Go backend that powers instant synchronization and collaborative shopping list management. | `Go` |
+| **[Vaultix Backend](https://github.com/AliFnieer/vaultix-backend)** | A secure secrets and password vault backend with encryption, JWT authentication, RBAC, and audit logging. | `Go` `Gin` `MongoDB` |
+| **[Vaultix Mobile](https://github.com/AliFnieer/vaultix-mobile)** | A cross-platform password manager with TOTP generation and encrypted on-device storage. | `Flutter` `Dart` |
+| **[Morph](https://github.com/AliFnieer/morph)** | A privacy-focused, offline file conversion CLI that processes files without uploading them. | `Go` |
+
+<!-- Optional: live project cards. Replace REPO_NAME with real repo names, then remove the comment markers.
+<p align="center">
+  <a href="https://github.com/AliFnieer/REPO_NAME"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AliFnieer&repo=REPO_NAME&theme=tokyonight&hide_border=true" alt="Project 1" /></a>
+  <a href="https://github.com/AliFnieer/REPO_NAME"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AliFnieer&repo=REPO_NAME&theme=tokyonight&hide_border=true" alt="Project 2" /></a>
+</p>
+-->
+
+---
+
 ## 🧭 Choose Your Path
 
 > Pick who you are, and I'll show you what matters most to you.
@@ -175,25 +194,6 @@ open_to:     [Collaborations, Interesting Projects, Good Conversations]
 | 🔌 **APIs & backend** | REST APIs and scalable services in Node.js and Go |
 | 🎨 **Frontend** | Responsive interfaces and smooth user experiences |
 | ⚡ **Optimization** | Databases, integrations, and performance tuning |
-
----
-
-## 📂 Featured Projects
-
-| Project | What it does | Tech |
-|---|---|---|
-| **[Needly Mobile](https://github.com/AliFnieer/needly-mobile)** | A cross-platform app for real-time shared shopping lists and household coordination. | `React Native` `Expo` `TypeScript` |
-| **[Needly Backend](https://github.com/AliFnieer/needly-backend)** | A Go backend that powers instant synchronization and collaborative shopping list management. | `Go` |
-| **[Vaultix Backend](https://github.com/AliFnieer/vaultix-backend)** | A secure secrets and password vault backend with encryption, JWT authentication, RBAC, and audit logging. | `Go` `Gin` `MongoDB` |
-| **[Vaultix Mobile](https://github.com/AliFnieer/vaultix-mobile)** | A cross-platform password manager with TOTP generation and encrypted on-device storage. | `Flutter` `Dart` |
-| **[Morph](https://github.com/AliFnieer/morph)** | A privacy-focused, offline file conversion CLI that processes files without uploading them. | `Go` |
-
-<!-- Optional: live project cards. Replace REPO_NAME with real repo names, then remove the comment markers.
-<p align="center">
-  <a href="https://github.com/AliFnieer/REPO_NAME"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AliFnieer&repo=REPO_NAME&theme=tokyonight&hide_border=true" alt="Project 1" /></a>
-  <a href="https://github.com/AliFnieer/REPO_NAME"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AliFnieer&repo=REPO_NAME&theme=tokyonight&hide_border=true" alt="Project 2" /></a>
-</p>
--->
 
 ---
 
