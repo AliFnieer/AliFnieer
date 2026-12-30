@@ -32,17 +32,36 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2.1.1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&hide=contribs&theme=tokyonight&hide_border=true
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"   # keep the last good card if the API fails
+
+      - name: Generate stats card (light)
+        uses: stats-organization/github-readme-stats-action@v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_rank=true&hide=contribs&theme=default&hide_border=true
+          path: profile/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
 
       - name: Generate top languages card
         uses: stats-organization/github-readme-stats-action@v2.1.1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&theme=tokyonight&hide_border=true
+          # C++ and CMake come from Flutter's generated desktop code
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide=c%2B%2B,cmake&theme=tokyonight&hide_border=true
           path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Generate top languages card (light)
+        uses: stats-organization/github-readme-stats-action@v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide=c%2B%2B,cmake&theme=default&hide_border=true
+          path: profile/top-langs-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
 
@@ -50,7 +69,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-3d-contrib profile
+          # the 3D action makes ten graphs; commit only the two the README uses
+          git add profile profile-3d-contrib/profile-green.svg profile-3d-contrib/profile-night-rainbow.svg
           git diff --staged --quiet || git commit -m "chore: update profile assets"
           git pull --rebase   # in case something was pushed during this run
           git push
