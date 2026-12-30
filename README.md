@@ -36,6 +36,10 @@
 
 ---
 
+Hi (أهلاً), I'm Ali. I'm a full-stack engineer in Tripoli, Libya, and I work at **Giga.LTD** on **[Giga.ly](https://giga.ly)**.
+
+Most days I'm writing TypeScript, Node.js and React, or Go and Laravel on the backend, usually with PostgreSQL behind it. Mobile is more of a hobby for me: I build apps with Flutter and React Native in my own time.
+
 ## Featured Projects
 
 ### Needly
@@ -56,61 +60,6 @@ A password manager. It's still in development.
 
 - [morph](https://github.com/AliFnieer/morph) converts files from the command line without uploading them anywhere. Written in Go.
 - [auth](https://github.com/AliFnieer/auth) is a login service you can reuse: sign-up, JWTs, email verification and password reset. Express, Prisma and PostgreSQL.
-
-## 🧭 Choose Your Path
-
-> Pick who you are, and I'll show you what matters most to you.
-
-<details>
-<summary><b>👔 I'm a recruiter or hiring manager</b></summary>
-<br />
-
-- **Role:** Full-Stack Developer at **Giga.LTD**, building products for **Giga.ly**
-- **Core stack:** TypeScript, Node.js (Express, Nest), React, Go (Gin), Laravel, PostgreSQL, MySQL, MongoDB, Flutter
-- **Strengths:** clean architecture, performance, and end-to-end product delivery
-- **Location:** Tripoli, Libya
-- **Reach me:** [ali.fnier.dev@gmail.com](mailto:ali.fnier.dev@gmail.com) or [LinkedIn](https://www.linkedin.com/in/ali-fnier-0a6066200)
-
-</details>
-
-<details>
-<summary><b>🧑‍💻 I'm a developer</b></summary>
-<br />
-
-- I enjoy API design, scalable backends, and polished React interfaces
-- Open to collaborations, code reviews, and technical conversations
-- Check the **Featured Projects** section below, then open an issue or say hi
-
-</details>
-
-<details>
-<summary><b>🚀 I have a project or an idea</b></summary>
-<br />
-
-- Web applications and dashboards, from database to UI
-- REST APIs and backend services in Node.js or Go
-- Cross-platform mobile apps with Flutter
-- Performance tuning and system optimization
-- Tell me about it: [start the conversation](mailto:ali.fnier.dev@gmail.com?subject=I%20have%20a%20project%20idea)
-
-</details>
-
----
-
-## 👨‍💻 About Me
-
-```yaml
-name:        Ali Fnier
-role:        Full-Stack Developer
-company:     Giga.LTD  # building products for Giga.ly
-location:    Tripoli, Libya
-focus:       [Web Development, REST APIs, Scalable Systems, Product Engineering]
-daily_stack: [TypeScript, Node.js, React, Go, Laravel, PostgreSQL]
-mindset:     "Great software doesn't just work. It connects, empowers, and inspires."
-open_to:     [Collaborations, Interesting Projects, Good Conversations]
-```
-
----
 
 ## 🧭 How I Work
 
