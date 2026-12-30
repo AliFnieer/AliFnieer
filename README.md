@@ -91,55 +91,20 @@ A password manager. It's still in development.
 
 Web apps, dashboards and REST APIs. I can take something from the database through to the screens people use, or just work on the part you need. I'm also happy to look at something that already exists and has become slow.
 
-## 🌌 Contribution Universe
+## GitHub Activity
 
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AliFnieer&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliFnieer&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=AliFnieer&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-</p>
-
-### 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=AliFnieer&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" alt="GitHub trophies" />
-</p>
-
-### 📈 Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AliFnieer&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" />
-</p>
-
-### 🐍 Contribution Snake
-
+<!-- These images are generated daily by .github/workflows/profile-assets.yml -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AliFnieer/AliFnieer/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AliFnieer/AliFnieer/output/github-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/AliFnieer/AliFnieer/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <img src="./profile-3d-contrib/profile-green.svg" alt="3D graph of Ali's GitHub contributions over the past year" width="100%" />
   </picture>
 </p>
 
----
-
-## ⚡ Live Activity
-
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
----
+<p align="center">
+  <img height="170" src="./profile/stats.svg" alt="GitHub stats" />
+  <img height="170" src="./profile/top-langs.svg" alt="Most used languages" />
+</p>
 
 ## 🤝 Let's Connect
 
