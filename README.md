@@ -5,11 +5,9 @@
   </picture>
 </p>
 
-<!-- ═══════════════ SOCIAL ICONS ═══════════════ -->
 <p align="center">
   <a href="https://www.linkedin.com/in/ali-fnier-0a6066200"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:ali.fnier.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/AliFnieer"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://giga.ly"><img src="https://img.shields.io/badge/Giga.ly-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Giga.ly" /></a>
 </p>
 
@@ -21,13 +19,11 @@
 </p>
 
 <p align="center">
-  <a href="#-about-me">About</a> ·
-  <a href="#-how-i-work">How I Work</a> ·
-  <a href="#-tech-stack">Stack</a> ·
-  <a href="#-skills--toolkit">Skills</a> ·
-  <a href="#-featured-projects">Projects</a> ·
-  <a href="#-contribution-universe">Universe</a> ·
-  <a href="#-lets-connect">Contact</a>
+  <a href="#featured-projects">Projects</a> ·
+  <a href="#tech-stack">Stack</a> ·
+  <a href="#what-i-can-help-with">What I Can Help With</a> ·
+  <a href="#github-activity">Activity</a> ·
+  <a href="#lets-connect">Contact</a>
 </p>
 
 ---
