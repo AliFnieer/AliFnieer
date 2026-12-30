@@ -61,17 +61,6 @@ A password manager. It's still in development.
 - [morph](https://github.com/AliFnieer/morph) converts files from the command line without uploading them anywhere. Written in Go.
 - [auth](https://github.com/AliFnieer/auth) is a login service you can reuse: sign-up, JWTs, email verification and password reset. Express, Prisma and PostgreSQL.
 
-## 🧭 How I Work
-
-| | Principle | In practice |
-|---|---|---|
-| 🏗️ | **Clean architecture** | Code that is easy to read, test, and hand over to the next person |
-| ⚡ | **Performance first** | Fast queries, lean payloads, and no wasted work on the hot path |
-| 🎯 | **User experience** | Interfaces that feel smooth, clear, and predictable |
-| 🛡️ | **Reliability** | Systems that behave well under load and fail gracefully |
-
----
-
 ## Tech Stack
 
 <p>
@@ -98,16 +87,9 @@ A password manager. It's still in development.
 | **Delivery** | Docker, GitHub Actions, CI/CD, Jest, Postman, Git, Linux |
 | **Other** | LLM integration, Claude Code, prompt engineering, RFID hardware |
 
-## 🚀 What I Do
+## What I Can Help With
 
-| | |
-|---|---|
-| 🌐 **Full-stack apps** | Modern, maintainable web applications from database to UI |
-| 🔌 **APIs & backend** | REST APIs and scalable services in Node.js and Go |
-| 🎨 **Frontend** | Responsive interfaces and smooth user experiences |
-| ⚡ **Optimization** | Databases, integrations, and performance tuning |
-
----
+Web apps, dashboards and REST APIs. I can take something from the database through to the screens people use, or just work on the part you need. I'm also happy to look at something that already exists and has become slow.
 
 ## 🌌 Contribution Universe
 
