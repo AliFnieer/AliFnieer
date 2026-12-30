@@ -53,6 +53,12 @@ A password manager. It's still in development.
 - [morph](https://github.com/AliFnieer/morph) converts files from the command line without uploading them anywhere. Written in Go.
 - [auth](https://github.com/AliFnieer/auth) is a login service you can reuse: sign-up, JWTs, email verification and password reset. Express, Prisma and PostgreSQL.
 
+Here's morph converting a JSON file and a few images:
+
+<p>
+  <img src="./assets/morph-demo.svg" alt="Terminal recording of morph converting a JSON file to YAML and PNG images to JPG" width="640" />
+</p>
+
 ## Tech Stack
 
 <p>
