@@ -22,13 +22,15 @@
 
 ---
 
-Hi (أهلاً), I'm Ali. I'm a full-stack engineer in Tripoli, Libya, and I work at **Giga.LTD** on **[Giga.ly](https://giga.ly)**.
+Hi (أهلاً), I'm Ali. I'm a full-stack engineer in Tripoli, Libya, and I work at **Giga.LTD** on **[Giga.ly](https://giga.ly)**. I build the web pages customers use, the APIs behind them, and the internal tools our team relies on.
 
 Most days I'm writing TypeScript, Node.js and React, or Go and Laravel on the backend, usually with PostgreSQL behind it. Mobile is more of a hobby for me: I build apps with Flutter and React Native in my own time.
 
 ## Featured Projects
 
 ### Needly
+
+[![needly-backend CI status](https://github.com/AliFnieer/needly-backend/actions/workflows/ci.yml/badge.svg)](https://github.com/AliFnieer/needly-backend/actions/workflows/ci.yml)
 
 A shopping list app that a whole household can share. You add what's missing, and whoever is at the shop can tick it off.
 
@@ -37,6 +39,9 @@ A shopping list app that a whole household can share. You add what's missing, an
 
 ### Vaultix
 
+[![vaultix-mobile CI status](https://github.com/AliFnieer/vaultix-mobile/actions/workflows/ci.yml/badge.svg)](https://github.com/AliFnieer/vaultix-mobile/actions/workflows/ci.yml)
+[![vaultix-backend CI status](https://github.com/AliFnieer/vaultix-backend/actions/workflows/ci.yml/badge.svg)](https://github.com/AliFnieer/vaultix-backend/actions/workflows/ci.yml)
+
 A password manager. It's still in development.
 
 - [vaultix-mobile](https://github.com/AliFnieer/vaultix-mobile) is the Flutter app. It works offline, keeps its local database encrypted, and generates 2FA codes for your other accounts on the device.
@@ -44,9 +49,11 @@ A password manager. It's still in development.
 
 ### Morph
 
+[![morph CI status](https://github.com/AliFnieer/morph/actions/workflows/ci.yml/badge.svg)](https://github.com/AliFnieer/morph/actions/workflows/ci.yml)
+
 [Morph](https://github.com/AliFnieer/morph) converts files on your own computer, so nothing gets uploaded to a website you don't know. It handles documents, PDFs, images, spreadsheets, archives and data files like JSON and YAML.
 
-It's a command-line tool written in Go. There's also a [web page](https://github.com/AliFnieer/morph/tree/main/web) for it in Next.js, if you'd rather drop a file than type a command.
+It's a command-line tool written in Go, with [downloads](https://github.com/AliFnieer/morph/releases/latest) for Linux, macOS and Windows. There's also a [web page](https://github.com/AliFnieer/morph/tree/main/web) for it in Next.js, if you'd rather drop a file than type a command.
 
 <p>
   <img src="./assets/morph-demo.svg" alt="Terminal recording of morph converting a JSON file to YAML and PNG images to JPG" width="640" />
@@ -98,8 +105,14 @@ Web apps, dashboards and REST APIs. I can take something from the database throu
 </p>
 
 <p align="center">
-  <img height="170" src="./profile/stats.svg" alt="GitHub stats" />
-  <img height="170" src="./profile/top-langs.svg" alt="Most used languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats.svg" />
+    <img height="170" src="./profile/stats-light.svg" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs.svg" />
+    <img height="170" src="./profile/top-langs-light.svg" alt="Most used languages" />
+  </picture>
 </p>
 
 ## Let's Connect
