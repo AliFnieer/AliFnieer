@@ -48,16 +48,19 @@ A password manager. It's still in development.
 - [vaultix-mobile](https://github.com/AliFnieer/vaultix-mobile) is the Flutter app. It works offline, keeps its local database encrypted, and generates 2FA codes for your other accounts on the device.
 - [vaultix-backend](https://github.com/AliFnieer/vaultix-backend) is the Go and MongoDB API. Saved passwords and notes are encrypted with AES-256-GCM, and security events go to an audit log.
 
-### Smaller things
+### Morph
 
-- [morph](https://github.com/AliFnieer/morph) converts files from the command line without uploading them anywhere. Written in Go.
-- [auth](https://github.com/AliFnieer/auth) is a login service you can reuse: sign-up, JWTs, email verification and password reset. Express, Prisma and PostgreSQL.
+[Morph](https://github.com/AliFnieer/morph) converts files on your own computer, so nothing gets uploaded to a website you don't know. It handles documents, PDFs, images, spreadsheets, archives and data files like JSON and YAML.
 
-Here's morph converting a JSON file and a few images:
+It's a command-line tool written in Go. There's also a [web page](https://github.com/AliFnieer/morph/tree/main/web) for it in Next.js, if you'd rather drop a file than type a command.
 
 <p>
   <img src="./assets/morph-demo.svg" alt="Terminal recording of morph converting a JSON file to YAML and PNG images to JPG" width="640" />
 </p>
+
+### Auth
+
+[auth](https://github.com/AliFnieer/auth) is a login service you can reuse in other projects: sign-up, JWTs, email verification and password reset. It uses Express, Prisma and PostgreSQL.
 
 ## Tech Stack
 
@@ -78,8 +81,8 @@ Here's morph converting a JSON file and a few images:
 | Area | Technologies |
 |---|---|
 | **Languages** | TypeScript, JavaScript, Go, PHP, Dart, Python, SQL, C++, C# |
-| **Backend** | Node.js, Express, Nest, Gin, Laravel, Django, REST APIs, OpenAPI / Swagger, JWT |
-| **Frontend** | React, Redux, React Query, Tailwind CSS, HTML5, CSS3, Figma |
+| **Backend** | Node.js, Express, NestJS, Gin, Laravel, Django, REST APIs, OpenAPI / Swagger, JWT |
+| **Frontend** | React, Next.js, Redux, React Query, Tailwind CSS, HTML5, CSS3, Figma |
 | **Mobile (hobby)** | Flutter, React Native, Expo, Android Studio, offline-first apps |
 | **Data** | PostgreSQL, MySQL, MongoDB, Redis, SQLite, Room, Prisma, Firebase |
 | **Delivery** | Docker, GitHub Actions, CI/CD, Jest, Postman, Git, Linux |
