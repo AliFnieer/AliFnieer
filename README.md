@@ -9,13 +9,7 @@
   <a href="https://www.linkedin.com/in/ali-fnier-0a6066200"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:ali.fnier.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://giga.ly"><img src="https://img.shields.io/badge/Giga.ly-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Giga.ly" /></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AliFnieer&label=Profile%20views&color=38BDF8&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/AliFnieer?label=Followers&style=flat-square&color=38BDF8" alt="Followers" />
-  <img src="https://img.shields.io/badge/Open%20to-Collaboration-22C55E?style=flat-square" alt="Open to collaboration" />
-  <img src="https://img.shields.io/badge/Based%20in-Tripoli%2C%20Libya-0EA5E9?style=flat-square" alt="Tripoli, Libya" />
+  <img src="https://img.shields.io/badge/Open%20to%20collaboration-22C55E?style=for-the-badge" alt="Open to collaboration" />
 </p>
 
 <p align="center">
@@ -80,13 +74,13 @@ It's a command-line tool written in Go. There's also a [web page](https://github
 
 | Area | Technologies |
 |---|---|
-| **Languages** | TypeScript, JavaScript, Go, PHP, Dart, Python, SQL, C++, C# |
-| **Backend** | Node.js, Express, NestJS, Gin, Laravel, Django, REST APIs, OpenAPI / Swagger, JWT |
-| **Frontend** | React, Next.js, Redux, React Query, Tailwind CSS, HTML5, CSS3, Figma |
-| **Mobile (hobby)** | Flutter, React Native, Expo, Android Studio, offline-first apps |
-| **Data** | PostgreSQL, MySQL, MongoDB, Redis, SQLite, Room, Prisma, Firebase |
-| **Delivery** | Docker, GitHub Actions, CI/CD, Jest, Postman, Git, Linux |
-| **Other** | LLM integration, Claude Code, prompt engineering, RFID hardware |
+| **Languages** | TypeScript, JavaScript, Go, PHP, Dart, SQL |
+| **Backend** | Node.js, Express, NestJS, Gin, Laravel |
+| **Frontend** | React, Next.js, React Query, Redux, Tailwind CSS |
+| **Mobile (hobby)** | Flutter, React Native, Expo |
+| **Data** | PostgreSQL, MongoDB, Redis, SQLite, Prisma |
+| **Delivery** | Docker, GitHub Actions, Jest, Linux |
+| **Other** | LLM integration, RFID hardware |
 
 ## What I Can Help With
 
