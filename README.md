@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <img src="./assets/banner-light.svg" alt="Ali Fnier, full-stack engineer at Giga.LTD, Tripoli, Libya" width="100%" />
+    <img src="./assets/banner-light.svg" alt="Ali Fnier, full-stack engineer, Tripoli, Libya" width="100%" />
   </picture>
 </p>
 
@@ -61,6 +61,7 @@ It's a command-line tool written in Go. There's also a [web page](https://github
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="42" height="42" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" title="React" width="42" height="42" />
+  <img src="./assets/tanstack-query.svg" alt="TanStack Query" title="TanStack Query" width="42" height="42" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="42" height="42" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" alt="Go" title="Go" width="42" height="42" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" alt="Laravel" title="Laravel" width="42" height="42" />
@@ -76,7 +77,7 @@ It's a command-line tool written in Go. There's also a [web page](https://github
 |---|---|
 | **Languages** | TypeScript, JavaScript, Go, PHP, Dart, SQL |
 | **Backend** | Node.js, Express, NestJS, Gin, Laravel |
-| **Frontend** | React, Next.js, React Query, Redux, Tailwind CSS |
+| **Frontend** | React, Next.js, TanStack Query, Redux, Tailwind CSS |
 | **Mobile (hobby)** | Flutter, React Native, Expo |
 | **Data** | PostgreSQL, MongoDB, Redis, SQLite, Prisma |
 | **Delivery** | Docker, GitHub Actions, Jest, Linux |
