@@ -36,24 +36,26 @@
 
 ---
 
-## 📂 Featured Projects
+## Featured Projects
 
-| Project | What it does | Tech |
-|---|---|---|
-| **[Needly Mobile](https://github.com/AliFnieer/needly-mobile)** | A cross-platform app for real-time shared shopping lists and household coordination. | `React Native` `Expo` `TypeScript` |
-| **[Needly Backend](https://github.com/AliFnieer/needly-backend)** | A Go backend that powers instant synchronization and collaborative shopping list management. | `Go` |
-| **[Vaultix Backend](https://github.com/AliFnieer/vaultix-backend)** | A secure secrets and password vault backend with encryption, JWT authentication, RBAC, and audit logging. | `Go` `Gin` `MongoDB` |
-| **[Vaultix Mobile](https://github.com/AliFnieer/vaultix-mobile)** | A cross-platform password manager with TOTP generation and encrypted on-device storage. | `Flutter` `Dart` |
-| **[Morph](https://github.com/AliFnieer/morph)** | A privacy-focused, offline file conversion CLI that processes files without uploading them. | `Go` |
+### Needly
 
-<!-- Optional: live project cards. Replace REPO_NAME with real repo names, then remove the comment markers.
-<p align="center">
-  <a href="https://github.com/AliFnieer/REPO_NAME"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AliFnieer&repo=REPO_NAME&theme=tokyonight&hide_border=true" alt="Project 1" /></a>
-  <a href="https://github.com/AliFnieer/REPO_NAME"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AliFnieer&repo=REPO_NAME&theme=tokyonight&hide_border=true" alt="Project 2" /></a>
-</p>
--->
+A shopping list app that a whole household can share. You add what's missing, and whoever is at the shop can tick it off.
 
----
+- [needly-mobile](https://github.com/AliFnieer/needly-mobile) is the Android and iOS app, written in React Native with Expo and TypeScript.
+- [needly-backend](https://github.com/AliFnieer/needly-backend) is the API, in Go with Gin, PostgreSQL and Redis. It pushes list changes over WebSockets and uses Redis Pub/Sub so that still works with more than one server running.
+
+### Vaultix
+
+A password manager. It's still in development.
+
+- [vaultix-mobile](https://github.com/AliFnieer/vaultix-mobile) is the Flutter app. It works offline, keeps its local database encrypted, and generates 2FA codes for your other accounts on the device.
+- [vaultix-backend](https://github.com/AliFnieer/vaultix-backend) is the Go and MongoDB API. Saved passwords and notes are encrypted with AES-256-GCM, and security events go to an audit log.
+
+### Smaller things
+
+- [morph](https://github.com/AliFnieer/morph) converts files from the command line without uploading them anywhere. Written in Go.
+- [auth](https://github.com/AliFnieer/auth) is a login service you can reuse: sign-up, JWTs, email verification and password reset. Express, Prisma and PostgreSQL.
 
 ## 🧭 Choose Your Path
 
