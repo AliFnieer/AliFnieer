@@ -106,50 +106,13 @@ Web apps, dashboards and REST APIs. I can take something from the database throu
   <img height="170" src="./profile/top-langs.svg" alt="Most used languages" />
 </p>
 
-## 🤝 Let's Connect
+## Let's Connect
 
-I'm open to interesting projects, collaborations, and good conversations about software. Email or LinkedIn is the best way to reach me.
-
-<details>
-<summary><b>💬 Ask me about</b></summary>
-<br />
-
-- Designing REST APIs in Node.js (Express, Nest) and Go (Gin)
-- Structuring React + TypeScript applications
-- PostgreSQL and MongoDB data modeling
-- Building cross-platform apps with Flutter
-- Shipping products end to end, from idea to production
-
-</details>
+If you have a project in mind, want to work on something together, or just want to talk about code, send me an [email](mailto:ali.fnier.dev@gmail.com) or find me on [LinkedIn](https://www.linkedin.com/in/ali-fnier-0a6066200).
 
 <p align="center">
-  <a href="mailto:ali.fnier.dev@gmail.com?subject=Let%27s%20work%20together">
-    <img src="https://img.shields.io/badge/%F0%9F%93%A9%20Let's%20work%20together-38BDF8?style=for-the-badge" alt="Let's work together" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/AliFnieer/AliFnieer/issues/new?title=%F0%9F%91%8B+Guestbook&body=Leave+me+a+message%21">
-    <img src="https://img.shields.io/badge/%F0%9F%93%96%20Sign%20my%20guestbook-22C55E?style=for-the-badge" alt="Sign my guestbook" />
-  </a>
-</p>
-
-<details>
-<summary>🕵️ <i>Psst... you scrolled this far</i></summary>
-<br />
-
-Most people never reach this part. If you found it, send me a message with the subject **"I found the secret"** and I'll happily reply.
-
-<p align="center">
-  <a href="mailto:ali.fnier.dev@gmail.com?subject=I%20found%20the%20secret">
-    <img src="https://img.shields.io/badge/I%20found%20it-38BDF8?style=flat-square" alt="I found it" />
-  </a>
-</p>
-
-</details>
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer quote" />
+  <a href="mailto:ali.fnier.dev@gmail.com"><img src="https://img.shields.io/badge/Email%20me-38BDF8?style=for-the-badge" alt="Email me" /></a>
+  <a href="https://github.com/AliFnieer/AliFnieer/issues/new?title=%F0%9F%91%8B+Guestbook&body=Leave+me+a+message%21"><img src="https://img.shields.io/badge/Sign%20my%20guestbook-22C55E?style=for-the-badge" alt="Sign my guestbook" /></a>
 </p>
 
 <!-- ═══════════════ FOOTER (animated) ═══════════════ -->
