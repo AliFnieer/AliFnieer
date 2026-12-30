@@ -1,12 +1,8 @@
-<!-- ═══════════════ HEADER (animated banner) ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=220&section=header&text=Ali%20Fnier&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Tripoli%2C%20Libya&descSize=20&descAlignY=58" alt="Ali Fnier banner" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/AliFnieer">
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=680&height=45&lines=%24+whoami;Ali+Fnier+%E2%80%94+Full-Stack+Developer;%24+cat+mission.txt;Building+modern+web+products;Crafting+scalable+backend+systems;Turning+ideas+into+real-world+solutions;%24+echo+%22Welcome+to+my+profile%21%22" alt="Typing animation" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+    <img src="./assets/banner-light.svg" alt="Ali Fnier, full-stack engineer at Giga.LTD, Tripoli, Libya" width="100%" />
+  </picture>
 </p>
 
 <!-- ═══════════════ SOCIAL ICONS ═══════════════ -->
@@ -113,9 +109,4 @@ If you have a project in mind, want to work on something together, or just want 
 <p align="center">
   <a href="mailto:ali.fnier.dev@gmail.com"><img src="https://img.shields.io/badge/Email%20me-38BDF8?style=for-the-badge" alt="Email me" /></a>
   <a href="https://github.com/AliFnieer/AliFnieer/issues/new?title=%F0%9F%91%8B+Guestbook&body=Leave+me+a+message%21"><img src="https://img.shields.io/badge/Sign%20my%20guestbook-22C55E?style=for-the-badge" alt="Sign my guestbook" /></a>
-</p>
-
-<!-- ═══════════════ FOOTER (animated) ═══════════════ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20&height=120&section=footer" alt="Footer" />
 </p>
